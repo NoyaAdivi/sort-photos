@@ -25,3 +25,4 @@ uncertain/
 
 # README images are allowed
 !docs/readme/*.png
+!docs/social/*.png
