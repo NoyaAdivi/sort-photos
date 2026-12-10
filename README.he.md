@@ -7,16 +7,16 @@
 <p align="center"><a href="README.md"><img src="docs/readme/lang-en.svg" height="44" alt="Read in English"></a></p>
 
 <p align="center">
-  <a href="#quick-start"><img src="https://img.shields.io/badge/%D7%94%D7%AA%D7%97%D7%9C%D7%94_%D7%9E%D7%94%D7%99%D7%A8%D7%94-FFD5C9?style=for-the-badge&logo=rocket&logoColor=A8483A" alt="התחלה מהירה"></a>
-  <a href="#how-it-works"><img src="https://img.shields.io/badge/%D7%90%D7%99%D7%9A_%D7%96%D7%94_%D7%A2%D7%95%D7%91%D7%93-DAD5FF?style=for-the-badge&logo=pytorch&logoColor=5548C8" alt="איך זה עובד"></a>
-  <a href="sort_photos.py"><img src="https://img.shields.io/badge/%D7%9C%D7%A7%D7%95%D7%93-D9F3E7?style=for-the-badge&logo=python&logoColor=1F7350" alt="לקוד"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/%D7%94%D7%AA%D7%97%D7%9C%D7%94_%D7%9E%D7%94%D7%99%D7%A8%D7%94-C9FFED?style=for-the-badge&logo=rocket&logoColor=3AA883" alt="התחלה מהירה"></a>
+  <a href="#how-it-works"><img src="https://img.shields.io/badge/%D7%90%D7%99%D7%9A_%D7%96%D7%94_%D7%A2%D7%95%D7%91%D7%93-D9D5FF?style=for-the-badge&logo=pytorch&logoColor=5348C8" alt="איך זה עובד"></a>
+  <a href="sort_photos.py"><img src="https://img.shields.io/badge/%D7%9C%D7%A7%D7%95%D7%93-F3E4D9?style=for-the-badge&logo=python&logoColor=73421F" alt="לקוד"></a>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/sort-photos?color=DAD5FF&labelColor=5548C8" alt="License"></a>
-  <a href="https://github.com/NoyaAdivi/sort-photos/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/sort-photos?color=FFD5C9&labelColor=A8483A" alt="Last commit"></a>
-  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/sort-photos?color=D9F3E7&labelColor=1F7350" alt="Top language"></a>
-  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/github/repo-size/NoyaAdivi/sort-photos?color=FBD5E0&labelColor=A03A5C" alt="Repo size"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/sort-photos?color=D9D5FF&labelColor=5348C8" alt="License"></a>
+  <a href="https://github.com/NoyaAdivi/sort-photos/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/sort-photos?color=C9FFED&labelColor=3AA883" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/sort-photos?color=F3E4D9&labelColor=73421F" alt="Top language"></a>
+  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/github/repo-size/NoyaAdivi/sort-photos?color=D5FBEE&labelColor=3AA07E" alt="Repo size"></a>
 </p>
 
 <h3 align="center">מפרידים בין המסמכים לזיכרונות, בלי לתייג אף תמונה.</h3>
@@ -90,11 +90,11 @@ Sorted/
 <p align="center"><a href="#quick-start"><img src="docs/readme/tech-stack-he.svg" width="100%" alt="טכנולוגיות"></a></p>
 
 <p align="center">
-  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-CFE6FA?style=for-the-badge&logo=python&logoColor=3F6D9F" alt="Python"></a>
-  <a href="https://pytorch.org"><img src="https://img.shields.io/badge/PyTorch-FBD5E0?style=for-the-badge&logo=pytorch&logoColor=A03A5C" alt="PyTorch"></a>
-  <a href="https://github.com/mlfoundations/open_clip"><img src="https://img.shields.io/badge/OpenCLIP-DAD5FF?style=for-the-badge&logo=openai&logoColor=5548C8" alt="OpenCLIP"></a>
-  <a href="https://python-pillow.org"><img src="https://img.shields.io/badge/Pillow-D9F3E7?style=for-the-badge&logo=python&logoColor=1F7350" alt="Pillow"></a>
-  <a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/pandas-FFD5C9?style=for-the-badge&logo=pandas&logoColor=A8483A" alt="pandas"></a>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-D3CFFA?style=for-the-badge&logo=python&logoColor=473F9F" alt="Python"></a>
+  <a href="https://pytorch.org"><img src="https://img.shields.io/badge/PyTorch-D5FBEE?style=for-the-badge&logo=pytorch&logoColor=3AA07E" alt="PyTorch"></a>
+  <a href="https://github.com/mlfoundations/open_clip"><img src="https://img.shields.io/badge/OpenCLIP-D9D5FF?style=for-the-badge&logo=openai&logoColor=5348C8" alt="OpenCLIP"></a>
+  <a href="https://python-pillow.org"><img src="https://img.shields.io/badge/Pillow-F3E4D9?style=for-the-badge&logo=python&logoColor=73421F" alt="Pillow"></a>
+  <a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/pandas-C9FFED?style=for-the-badge&logo=pandas&logoColor=3AA883" alt="pandas"></a>
 </p>
 
 <a name="quick-start"></a>
@@ -153,10 +153,10 @@ JPG, PNG, BMP, WEBP, TIFF, GIF ו־HEIC/HEIF (דרך `pillow-heif`). במחשב 
 <p align="center"><a href="https://www.linkedin.com/in/noya-adivi/"><img src="docs/readme/footer-he.svg" width="100%" alt="נוצר על ידי נויה אדיבי"></a></p>
 
 <p align="center">
-  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/badge/%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-FFD5C9?style=for-the-badge&logo=github&logoColor=A8483A" alt="לפרויקט"></a>
-  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-DAD5FF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzU1NDhDOCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
-  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/%D7%AA%D7%99%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA-D9F3E7?style=for-the-badge&logo=githubpages&logoColor=1F7350" alt="תיק עבודות"></a>
-  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/%D7%A2%D7%95%D7%93_%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%D7%99%D7%9D-FBD5E0?style=for-the-badge&logo=github&logoColor=A03A5C" alt="עוד פרויקטים"></a>
+  <a href="https://github.com/NoyaAdivi/sort-photos"><img src="https://img.shields.io/badge/%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-C9FFED?style=for-the-badge&logo=github&logoColor=3AA883" alt="לפרויקט"></a>
+  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-D9D5FF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzU1NDhDOCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/%D7%AA%D7%99%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA-F3E4D9?style=for-the-badge&logo=githubpages&logoColor=73421F" alt="תיק עבודות"></a>
+  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/%D7%A2%D7%95%D7%93_%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%D7%99%D7%9D-D5FBEE?style=for-the-badge&logo=github&logoColor=3AA07E" alt="עוד פרויקטים"></a>
 </p>
 
 </div>
